@@ -1,0 +1,21 @@
+{
+  "project": "Telco Customer Churn \u2014 Advanced Data Science Project",
+  "python_recommended": "3.11",
+  "dataset": "IBM Telco Customer Churn public sample; downloaded on first run and SHA-256 verified",
+  "features": [
+    "EDA",
+    "data-quality audit",
+    "feature engineering",
+    "5 classifier comparison",
+    "5-fold stratified CV",
+    "RandomizedSearchCV",
+    "validation threshold selection",
+    "holdout evaluation",
+    "permutation importance",
+    "optional SHAP",
+    "Streamlit dashboard"
+  ],
+  "syntax_check": "passed",
+  "automated_tests": "2 passed",
+  "full_pipeline_execution": "not run in build environment because public dataset download was unavailable here"
+}
